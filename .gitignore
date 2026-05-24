@@ -22,3 +22,19 @@
 Homestead.json
 Homestead.yaml
 Thumbs.db
+
+
+# Backup / archive files
+*.zip
+*.rar
+*.7z
+
+# Local database files
+/database/*.sqlite
+/database/*.sqlite-journal
+
+# Optional: old/reference migration folders
+# Bỏ comment nếu 2 thư mục này chỉ để tham khảo, không phải code chính
+# /database/migrations_v2/
+# /database/seeders_v2/
+*.mp4
